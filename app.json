@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Rota do ET",
+    "slug": "rota-do-et",
+    "platforms": ["ios", "android"],
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "bundleIdentifier": "com.expo.rota-do-et",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.expo.rota-do-et"
+    },
+    "permissions": [
+      "ACCESS_FINE_LOCATION",
+      "ACCESS_COARSE_LOCATION"
+    ]
+  }
+}
